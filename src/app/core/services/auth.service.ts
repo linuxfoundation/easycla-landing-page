@@ -218,7 +218,6 @@ export class AuthService {
         // this.router.navigate([targetRoute]);
         if (targetRoute !== '/') {
           const type = JSON.parse(this.storageService.getItem('type'));
-          // Self Serve does not use hash routing, so the Company lens takes no `#/auth` suffix.
           const redirectURL = (type === 'Projects')
             ? EnvConfig.default[AppSettings.PROJECT_CONSOLE_LINK_V2] + REDIRECT_AUTH_ROUTE
             : environment.companyLensURL;
