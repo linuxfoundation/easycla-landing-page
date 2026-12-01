@@ -1,9 +1,9 @@
 # LandingPage
 
 This is the EasyCLA landing page repository. It is a small single page app which
-provides links to the Project Control Center (PCC) for onboarding, the CLA
-Corporate console for managers to review and manage their organization's CLA
-approval lists, and documentation for the contributor console.
+provides links to the Project Control Center (PCC) for onboarding, the Company
+lens in LFX Self Serve for CLA managers, and documentation for the contributor
+console.
 
 ![EasyCLA Landing Page](docs/imgs/landing-page-example.png)
 

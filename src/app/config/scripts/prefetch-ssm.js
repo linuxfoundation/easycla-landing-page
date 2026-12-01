@@ -3,7 +3,7 @@
 
 const fs = require('fs');
 const RetrieveSSMValues = require('./read-ssm');
-const configVarArray = ['auth0-clientId', 'auth0-domain', 'proj-console-link', 'lfx-header', 'lfx-footer', 'corp-console-link', 'corporate-v2-base', 'admin-v2-base'];
+const configVarArray = ['auth0-clientId', 'auth0-domain', 'proj-console-link', 'lfx-header', 'lfx-footer', 'admin-v2-base'];
 const region = 'us-east-1';
 const stageEnv = process.env.STAGE_ENV;
 const AWS_SSM_JSON_PATH = './src/app/config/cla-env-config.json';
@@ -14,7 +14,6 @@ async function prefetchSSM() {
   console.log('Fetching completed.');
 
   //test for local
-  // result['corp-console-link'] = 'http://localhost:8101/';
   // result['proj-console-link'] = 'http://localhost:8101/';
   console.log(`Saving configuration to file: ${AWS_SSM_JSON_PATH}...`);
   fs.writeFile(AWS_SSM_JSON_PATH, JSON.stringify(result), function (err) {

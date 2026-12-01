@@ -12,6 +12,7 @@ export const environment = {
   intercomId: 'mxl90k6y',
   auth0IntercomClaim: 'http://lfx.dev/claims/intercom',
   auth0UsernameClaim: 'https://sso.linuxfoundation.org/claims/username',
+  companyLensURL: 'https://app.dev.lfx.dev/company',
 };
 /*
  * For easier debugging in development mode, you can import the following file
