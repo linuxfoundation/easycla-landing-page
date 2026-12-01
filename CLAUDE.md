@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What This Is
 
-EasyCLA Landing Page — a small Angular 15 single-page app that provides links to the Project Control Center (PCC) for CLA onboarding, the Corporate Console for managing CLA approval lists, and contributor documentation. Deployed to AWS via Serverless Framework (S3 + CloudFront + Lambda@Edge).
+EasyCLA Landing Page — a small Angular 15 single-page app that provides links to the Project Control Center (PCC) for CLA onboarding, the Company lens in LFX Self Serve for CLA managers, and contributor documentation. Deployed to AWS via Serverless Framework (S3 + CloudFront + Lambda@Edge).
 
 ## Commands
 
