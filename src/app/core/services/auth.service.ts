@@ -21,6 +21,7 @@ import { EnvConfig } from '../../config/cla-env-utils';
 import { AppSettings } from 'src/app/config/app-settings';
 import { REDIRECT_AUTH_ROUTE } from 'src/app/config/auth-utils';
 import { StorageService } from './storage.service';
+import { environment } from 'src/environments/environment';
 
 @Injectable({
   providedIn: 'root',
@@ -217,8 +218,11 @@ export class AuthService {
         // this.router.navigate([targetRoute]);
         if (targetRoute !== '/') {
           const type = JSON.parse(this.storageService.getItem('type'));
-          const redirectConsole = (type === 'Projects') ? AppSettings.PROJECT_CONSOLE_LINK_V2 : AppSettings.CORPORATE_CONSOLE_LINK_V2;
-          window.open(EnvConfig.default[redirectConsole] + REDIRECT_AUTH_ROUTE, '_self');
+          // Self Serve does not use hash routing, so the Company lens takes no `#/auth` suffix.
+          const redirectURL = (type === 'Projects')
+            ? EnvConfig.default[AppSettings.PROJECT_CONSOLE_LINK_V2] + REDIRECT_AUTH_ROUTE
+            : environment.companyLensURL;
+          window.open(redirectURL, '_self');
         } else {
           this.router.navigate([targetRoute]);
         }

@@ -71,13 +71,12 @@ export class ClaConsoleSectionComponent implements OnInit {
 
   redirectAsPerTypeAndVersion(type: string) {
     const  projectConsoleUrl = EnvConfig.default[AppSettings.PROJECT_CONSOLE_LINK_V2];
-    const  corporateConsoleUrl = EnvConfig.default[AppSettings.CORPORATE_CONSOLE_LINK_V2];
- 
+
     if (type === 'Projects') {
       window.open(projectConsoleUrl, '_self');
     }
     if (type === 'Organizations') {
-      window.open(corporateConsoleUrl, '_self');
+      window.open(environment.companyLensURL, '_self');
     }
   }
 }
