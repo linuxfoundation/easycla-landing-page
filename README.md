@@ -1,5 +1,7 @@
 # LandingPage
 
+> minor docs clarification
+
 This is the EasyCLA landing page repository. It is a small single page app which
 provides links to the Project Control Center (PCC) for onboarding, the Company
 lens in LFX Self Serve for CLA managers, and documentation for the contributor
