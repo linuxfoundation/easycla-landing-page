@@ -113,3 +113,5 @@ dist
 
 # Playwright MCP output
 .playwright-mcp/
+
+package-lock.json
